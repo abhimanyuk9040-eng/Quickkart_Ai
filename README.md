@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # QuickKart — Quick Commerce Grocery Delivery Application
 
 A full-stack, Blinkit-inspired instant grocery delivery platform built with **React + Vite + Tailwind CSS**, **Node.js + Express**, **MySQL (`quickkart_db`)**, **Socket.io**, **JWT + bcrypt**, **Razorpay (test mode)**, **Cloudinary / local uploads**, and **CSV/PDF reporting**.
@@ -109,3 +110,6 @@ Open **http://localhost:5173** in your browser.
 - Transactional order placement & stock deduction with `inventory_logs` audit trail
 - `helmet` headers, `express-rate-limit` on API & auth routes, `express-validator` input validation
 - HMAC-SHA256 Razorpay payment signature verification
+=======
+# Quickkart_Ai
+>>>>>>> 70483e5ff1633af0e60821b9b343e9ea6434a987
